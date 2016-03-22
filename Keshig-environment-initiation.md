@@ -7,8 +7,11 @@ git clone https://github.com/subutai-io/subos.git
 cd subos
 ./autobuild.sh -v -t 201 // choose unique id in order to avoid conflict with yr test env-t
 ```
-
-ssh into your newly created RH and perform these commands
+Copy requisites inside RH
+```
+scp templ/management.tar.gz templ/buildmng.sh ubuntu@rhIP:~
+```
+Ssh into your newly created RH and perform these commands
 ```
 sudo subutai import management
 sudo subutai clone master worker
@@ -37,5 +40,15 @@ Get Subutai-io/base repository and install required maven plugin
 ```
 git clone https://github.com/subutai-io/base.git
 cd base/management
-mvn -q clean install -P deb // first maven build
+mvn clean install -P deb // first maven build
 ```
+Install golang
+Clone Keshig repo
+Build Keshig
+Configuration details
+Keshig as system service
+Portforwarding on RH
+GitHub webhook configuration
+Tests
+
+
