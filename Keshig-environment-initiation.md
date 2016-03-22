@@ -42,13 +42,13 @@ git clone https://github.com/subutai-io/base.git
 cd base/management
 mvn clean install -P deb // first maven build
 ```
-Install golang
-Clone Keshig repo
-Build Keshig
-Configuration details
-Keshig as system service
-Portforwarding on RH
-GitHub webhook configuration
-Tests
+### Install golang
+### Clone Keshig repo
+### Build Keshig
+### Configuration details
+### Keshig as system service
+### Portforwarding on RH
+### GitHub webhook configuration
+### Tests
 
 
